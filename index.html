@@ -4,87 +4,99 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Hanin Karkadan · Visual & AI Content Creator, Jeddah</title>
-<meta name="claude:search" content="Personal portfolio website of a visual and AI content creator and video editor. Visitors watch a sliding strip of vertical reels, filter a grid of brand videos that play on hover and open in a player, browse a photo gallery, and find contact links. Light warm page with serif headlines, indigo and peach accents.">
+<meta name="claude:search" content="Personal portfolio website of a visual and AI content creator and video editor. A white page with huge black headline type and a phone playing a reel set between the words, an indigo band with a carousel of rounded video cards, a collage with a giant chunky name, arch-shaped photo cards and contact links.">
 <meta name="description" content="Hanin Karkadan is a visual content creator, AI content creator and video editor based in Jeddah, Saudi Arabia. Photo, video, edit and AI for brands like STC, Pepsi, GODIVA and Historic Jeddah.">
 <meta property="og:title" content="Hanin Karkadan · Visual & AI Content Creator">
 <meta property="og:description" content="Photo, video, edit and AI visuals for brands. Based in Jeddah.">
 <meta property="og:image" content="https://haninvisuals.com/media/og.jpg">
-<meta property="og:url" content="https://haninvisuals.com/">
-<meta name="theme-color" content="#faf7f3">
+<meta name="theme-color" content="#ffffff">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Syne:wght@600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="chrome" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/><stop offset=".18" stop-color="#b9bccb"/><stop offset=".36" stop-color="#3a3d4d"/>
+      <stop offset=".52" stop-color="#f4f5fa"/><stop offset=".7" stop-color="#7d8196"/><stop offset=".86" stop-color="#e9eaf2"/><stop offset="1" stop-color="#4a4d5e"/>
+    </linearGradient>
+    <radialGradient id="shine" cx=".32" cy=".28" r=".5"><stop offset="0" stop-color="#fff" stop-opacity=".95"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+    <g id="blob"><path d="M30 92c-18-10-22-38-6-52 14-12 30-2 44-14S96 2 116 12s14 40 0 54-30 6-40 22-28 14-46 4z" fill="url(#chrome)"/><path d="M30 92c-18-10-22-38-6-52 14-12 30-2 44-14S96 2 116 12s14 40 0 54-30 6-40 22-28 14-46 4z" fill="url(#shine)"/></g>
+    <g id="knot"><path d="M20 70c0-30 40-50 60-30s-10 50 10 56 40-20 30-44" fill="none" stroke="url(#chrome)" stroke-width="22" stroke-linecap="round"/><path d="M20 70c0-30 40-50 60-30" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="4" stroke-linecap="round" transform="translate(-3 -6)"/></g>
+  </defs>
+</svg>
 
-<header class="nav">
-  <a class="brand" href="#top">Hanin<span>.</span></a>
-  <nav aria-label="Main">
-    <a href="#work">Work</a><a href="#photo">Photography</a><a href="#about">About</a><a href="#contact" class="pill">Let's work together</a>
+<header class="top">
+  <nav class="side" aria-label="Main">
+    <a href="#top" class="on">Explore <i>→</i></a><a href="#work">Work</a><a href="#about">About</a><a href="#lens">Photography</a><a href="#contact">Contact</a>
   </nav>
+  <a class="mark" href="#top">HANIN</a>
+  <a class="mailicon" href="#contact" aria-label="Contact">✉</a>
 </header>
 
 <main id="top">
   <section class="hero">
-    <p class="eyebrow"><span class="dot"></span>Available for projects · Jeddah, Saudi Arabia</p>
-    <h1>I shoot, edit <em>&amp;</em> generate<br>visuals that <em>move</em> people.</h1>
-    <p class="lede">Hanin Karkadan, visual content creator, AI content creator and video editor. Camera in one hand, AI in the other, for brands like STC, Pepsi, GODIVA and Historic Jeddah.</p>
-    <div class="cta"><a class="btn" href="#work">See the work</a><a class="btn ghost" href="mailto:Karkadanhanin@gmail.com">Karkadanhanin@gmail.com</a></div>
+    <h1><span class="l1">VISUALS</span><span class="l2">that move</span></h1>
+    <div class="phone"><video src="media/clip-godiva.mp4" poster="media/poster-godiva.jpg" muted loop playsinline autoplay aria-label="GODIVA reel"></video></div>
+    <svg class="chrome c1" viewBox="0 0 140 110" aria-hidden="true"><use href="#blob"/></svg>
+    <svg class="chrome c2" viewBox="0 0 140 110" aria-hidden="true"><use href="#knot"/></svg>
   </section>
 
-  <section class="strip" aria-label="Recent reels">
-    <div class="track" id="track"></div>
-  </section>
-
-  <section class="logos" aria-label="Clients">
-    <p>Trusted by</p>
-    <ul><li>STC</li><li>Pepsi</li><li>GODIVA</li><li>flynas</li><li>BSF</li><li>Historic Jeddah</li><li>Panda</li><li>Nahdi</li><li>Coufique</li></ul>
-  </section>
-
-  <section class="sec" id="work">
-    <div class="head">
-      <h2>Selected <em>work</em></h2>
-      <div class="filters" role="tablist" aria-label="Filter work">
-        <button role="tab" aria-selected="true" data-f="all">All</button>
-        <button role="tab" aria-selected="false" data-f="ai">AI content</button>
-        <button role="tab" aria-selected="false" data-f="film">Shot &amp; edited</button>
-      </div>
-    </div>
-    <div class="grid" id="grid"></div>
-  </section>
-
-  <section class="sec services">
-    <div class="head"><h2>What I <em>do</em></h2></div>
-    <ol class="svc">
-      <li><span class="n">01</span><h3>AI content</h3><p>Realistic AI images and videos for campaigns, animated and finished in the edit.</p><small>Higgsfield · Kling · Runway · Seedance · Nano Banana</small></li>
-      <li><span class="n">02</span><h3>Video editing</h3><p>Reels, ads and brand films cut for rhythm, sound and the platform they live on.</p><small>Premiere Pro · After Effects</small></li>
-      <li><span class="n">03</span><h3>Videography</h3><p>Planning and shooting brand content from the first concept to the final delivery.</p><small>Concept · Shoot · Direction</small></li>
-      <li><span class="n">04</span><h3>Photography</h3><p>Places, products, people and events, edited with a warm cinematic grade.</p><small>Photoshop · Lightroom</small></li>
-    </ol>
-  </section>
-
-  <section class="sec" id="photo">
-    <div class="head"><h2>Through my <em>lens</em></h2><p>Historic Jeddah (Al-Balad) and a leather craftsman's studio.</p></div>
-    <div class="photos" id="photos"></div>
-  </section>
-
-  <section class="sec about" id="about">
-    <figure><img src="media/hanin.jpg" alt="Portrait of Hanin Karkadan" loading="lazy" width="820" height="1026"></figure>
+  <section class="intro">
+    <p class="k">My process.<br><b>What I create.</b></p>
     <div>
-      <h2>Hi, I'm <em>Hanin</em></h2>
-      <p class="big">I'm a visual content creator working across photography, videography, video editing and AI. The edit is where I'm happiest: shaping raw footage into something cinematic.</p>
-      <p>I pair traditional production with generative AI, so brands get visuals that feel new and still feel crafted. I studied advertising at the University of Business and Technology and have spent the last years at Acquaint Communications, creating for commercial brands across Saudi Arabia.</p>
-      <dl class="stats">
-        <div><dt>3+</dt><dd>years creating for brands</dd></div>
-        <div><dt>15+</dt><dd>brands &amp; campaigns</dd></div>
-        <div><dt>4</dt><dd>photo · video · edit · AI</dd></div>
-      </dl>
+      <p class="k"><b>Every piece is a mix of camera craft, careful editing and AI.</b> Visual content creator, AI content creator and video editor in Jeddah.</p>
+      <a class="go" href="#work">See my work <i>→</i></a>
     </div>
   </section>
 
-  <section class="sec clients">
-    <div class="head"><h2>Clients <em>&amp;</em> roles</h2></div>
+  <section class="band" id="work">
+    <div class="tabs" role="tablist" aria-label="Work type">
+      <button role="tab" data-f="film" aria-selected="false">Shot &amp; edited</button>
+      <button role="tab" data-f="ai" aria-selected="true">AI WORK</button>
+      <button role="tab" data-f="all" aria-selected="false">All</button>
+    </div>
+    <div class="car">
+      <button class="arw prev" aria-label="Previous">←</button>
+      <div class="rail" id="rail"></div>
+      <button class="arw next" aria-label="Next">→</button>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="txt">
+      <p>I'm Hanin, a visual content creator working across photography, videography, video editing and AI. The edit is where I'm happiest: shaping raw footage into something cinematic.</p>
+      <p>I pair traditional production with generative AI, so brands get visuals that feel new and still feel crafted. 3+ years creating for brands like STC, Pepsi, GODIVA, flynas and Historic Jeddah.</p>
+      <a class="go" href="#contact">Work with me <i>→</i></a>
+    </div>
+    <div class="collage">
+      <svg class="chrome c3" viewBox="0 0 140 110" aria-hidden="true"><use href="#knot"/></svg>
+      <img class="small" src="media/DSC00921.jpg" alt="Historic Jeddah, photo by Hanin" loading="lazy">
+      <img class="main" src="media/hanin.jpg" alt="Portrait of Hanin Karkadan" loading="lazy">
+      <img class="tiny" src="media/ai-real1.jpg" alt="Still from an AI campaign by Hanin" loading="lazy">
+    </div>
+    <p class="giant" aria-hidden="true">HANIN</p>
+  </section>
+
+  <section class="sec" id="lens">
+    <h2>Through my lens</h2>
+    <div class="arches" id="arches"></div>
+  </section>
+
+  <section class="sec">
+    <h2>What I do</h2>
+    <ul class="svc">
+      <li><b>AI content</b><span>Realistic AI images and videos for campaigns, animated and finished in the edit.</span><small>Higgsfield · Kling · Runway · Seedance · Nano Banana</small></li>
+      <li><b>Video editing</b><span>Reels, ads and brand films cut for rhythm, sound and the platform.</span><small>Premiere Pro · After Effects</small></li>
+      <li><b>Videography</b><span>Planning and shooting brand content from concept to delivery.</span><small>Concept · Shoot · Direction</small></li>
+      <li><b>Photography</b><span>Places, products, people and events with a warm cinematic grade.</span><small>Photoshop · Lightroom</small></li>
+    </ul>
+  </section>
+
+  <section class="sec">
+    <h2>Clients &amp; roles</h2>
     <ul class="roles">
       <li><b>STC</b><span>AI content &amp; video editing</span></li>
       <li><b>Pepsi</b><span>AI content &amp; video editing</span></li>
@@ -92,34 +104,34 @@
       <li><b>BSF</b><span>AI content &amp; video editing</span></li>
       <li><b>Al Salamah Hospital</b><span>AI content &amp; video editing</span></li>
       <li><b>Coufique</b><span>AI content &amp; video editing</span></li>
-      <li><b>Historic Jeddah (Al-Balad)</b><span>Photo, video &amp; editing · Assistant director, winter campaign</span></li>
+      <li><b>Historic Jeddah</b><span>Photo, video &amp; edit · AD, winter campaign</span></li>
       <li><b>GODIVA</b><span>Videography &amp; editing</span></li>
       <li><b>Nahdi Clinic</b><span>Videography &amp; editing</span></li>
       <li><b>Panda</b><span>Videography</span></li>
-      <li><b>Balad Beast</b><span>Event photography, 2024 &amp; 2025</span></li>
+      <li><b>Balad Beast</b><span>Event photography 2024 &amp; 2025</span></li>
       <li><b>Acquaint Communications</b><span>Visual content creator, 2024 to now</span></li>
     </ul>
   </section>
 
   <section class="contact" id="contact">
-    <p class="eyebrow">Have a campaign in mind?</p>
-    <h2>Let's make<br>something <em>together.</em></h2>
+    <svg class="chrome c4" viewBox="0 0 140 110" aria-hidden="true"><use href="#blob"/></svg>
+    <h2>LET'S<br><span>create</span></h2>
     <a class="mail" href="mailto:Karkadanhanin@gmail.com">Karkadanhanin@gmail.com</a>
-    <div class="cta">
-      <a class="btn light" href="https://wa.me/966564661117" target="_blank" rel="noopener">WhatsApp</a>
-      <a class="btn ghost light" href="https://www.linkedin.com/in/hanin-karkadan-82b896247/" target="_blank" rel="noopener">LinkedIn</a>
-      <a class="btn ghost light" href="HaninKarkadan-CV.pdf" target="_blank">Download CV</a>
+    <div class="links">
+      <a class="go light" href="https://wa.me/966564661117" target="_blank" rel="noopener">WhatsApp <i>→</i></a>
+      <a class="go light" href="https://www.linkedin.com/in/hanin-karkadan-82b896247/" target="_blank" rel="noopener">LinkedIn <i>→</i></a>
+      <a class="go light" href="HaninKarkadan-CV.pdf" target="_blank">CV <i>→</i></a>
     </div>
   </section>
 </main>
 
 <footer><span>© <span id="y"></span> Hanin Karkadan</span><span>Jeddah, Saudi Arabia</span><a href="#top">Back to top ↑</a></footer>
 
-<dialog id="player" aria-label="Video player">
+<dialog id="player" aria-label="Viewer">
   <button class="x" data-close aria-label="Close">×</button>
-  <button class="nv prev" aria-label="Previous">‹</button>
-  <div class="frame"><video id="pv" controls playsinline></video><p id="pcap"></p></div>
-  <button class="nv next" aria-label="Next">›</button>
+  <button class="nv pv" aria-label="Previous">‹</button>
+  <div class="frame"><video id="pvid" controls playsinline></video><p id="pcap"></p></div>
+  <button class="nv nx" aria-label="Next">›</button>
 </dialog>
 
 <script src="main.js"></script>
