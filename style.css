@@ -1,6 +1,6 @@
 /* VOICE  bold, clean, fashion-studio; after her reference (white page, giant black type, chrome toys, one colour band)
    IDEA   a product launch page where the "product" is her reel
-   PICTURE a phone playing her reel standing between two giant words, chrome blobs around it
+   PICTURE two giant words with chrome blobs floating beside them
    COLOUR white, black type, her indigo #3b4a9e as the one band colour, periwinkle + peach accents
    TYPE   Syne 800 display, Dela Gothic One for the chunky name, Manrope text */
 :root{--ink:#0e0f17;--soft:#5b5e70;--line:#ececf2;--indigo:#3b4a9e;--peri:#8d9be0;--peach:#f2b48a;--peach2:#fcebdf;
@@ -25,17 +25,14 @@ h1,h2{margin:0;font-family:var(--disp);font-weight:800;line-height:.9;letter-spa
 @media(max-width:640px){.side a[href="#about"],.side a[href="#lens"]{display:none}}
 
 /* hero */
-.hero{position:relative;padding:clamp(10px,3vw,40px) var(--pad) clamp(30px,5vw,60px);max-width:1500px;margin:0 auto;min-height:clamp(340px,52vw,720px)}
+.hero{position:relative;padding:clamp(10px,3vw,40px) var(--pad) clamp(30px,5vw,60px);max-width:1500px;margin:0 auto;}
 .hero h1{position:relative;z-index:1;display:flex;flex-direction:column;font-size:clamp(40px,13vw,210px)}
 .hero .l1{align-self:flex-end}
 .hero .l2{font-weight:700;text-transform:lowercase;letter-spacing:-.04em}
-.phone{position:absolute;z-index:3;left:50%;top:clamp(20px,4vw,60px);width:clamp(140px,19vw,290px);aspect-ratio:9/16;transform:translateX(-50%) rotate(-6deg);border-radius:clamp(22px,2.6vw,40px);overflow:hidden;border:clamp(5px,.7vw,10px) solid #0e0f17;background:#000;box-shadow:0 40px 60px -30px #0e0f1799,0 0 0 2px #fff inset;animation:bob 6s ease-in-out infinite}
-.phone video{width:100%;height:100%;object-fit:cover}
-@keyframes bob{50%{transform:translateX(-50%) rotate(-3deg) translateY(-10px)}}
 .chrome{position:absolute;z-index:4;filter:drop-shadow(0 18px 18px #0e0f1740);pointer-events:none;animation:spin 9s ease-in-out infinite}
 @keyframes spin{50%{transform:rotate(10deg) translateY(-8px)}}
-.c1{width:clamp(80px,11vw,170px);left:calc(50% - clamp(140px,17vw,250px));top:clamp(30px,6vw,90px)}
-.c2{width:clamp(60px,8vw,120px);left:calc(50% + clamp(60px,9vw,140px));bottom:clamp(20px,4vw,60px);animation-delay:-3s}
+.c1{width:clamp(70px,10vw,160px);left:77%;top:clamp(120px,17vw,280px)}
+.c2{width:clamp(56px,7vw,110px);left:56%;top:clamp(0px,1vw,16px);animation-delay:-3s}
 
 /* intro */
 .intro{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px 40px;padding:0 var(--pad) clamp(40px,5vw,70px);max-width:1500px;margin:0 auto}
@@ -129,8 +126,7 @@ dialog::backdrop{background:#0e0f17ee}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
 @media(max-width:640px){
 .hero{min-height:0;display:flex;flex-direction:column}
-.phone{position:relative;left:auto;top:auto;transform:rotate(-4deg);margin:18px auto 0;width:52vw;animation:none}
-.c1{left:4%;top:auto;bottom:24%;width:72px}.c2{right:6%;left:auto;bottom:10%}
+.c1{left:auto;right:5%;top:62px;width:58px}.c2{display:none}
 .arw{display:none}.car{grid-template-columns:minmax(0,1fr)}.rail{padding-inline:var(--pad)}
 .item{width:66vw}.c4{display:none}
 }
