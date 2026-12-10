@@ -18,7 +18,7 @@ const WORK = [
 const PHOTOS = ["DSC03221","DSC01667","123","DSC09728","DSC00918","DSC09186","DSC7832","DSC00717","DSC09724","DSC00921","DSC09217","DSC01665","DSC00713","DSC09718","DSC09079"];
 const poster = w => `media/${w.poster || w.id}.jpg`;
 const $ = s => document.querySelector(s);
-let filter = "ai";
+const filter = "ai";
 
 function renderRail() {
   const list = WORK.filter(w => filter === "all" || w.k === filter);
@@ -42,15 +42,18 @@ function renderRail() {
     it.querySelector(".pill").addEventListener("mouseleave", () => { v.pause(); it.classList.remove("playing"); });
   });
 }
-document.querySelectorAll(".tabs button").forEach(b => b.addEventListener("click", () => {
-  filter = b.dataset.f;
-  document.querySelectorAll(".tabs button").forEach(x => x.setAttribute("aria-selected", x === b));
-  renderRail();
-}));
 renderRail();
 const slide = d => { const r = $("#rail"), it = r.querySelector(".item"); r.scrollBy({left: d * (it ? it.offsetWidth + 24 : 300), behavior: "smooth"}); };
 $(".car .prev").onclick = () => slide(-1);
 $(".car .next").onclick = () => slide(1);
+
+const FILMS = WORK.filter(w => w.k === "film");
+$("#fgrid").innerHTML = FILMS.map(w =>
+  `<button class="fcard" data-film="${w.id}" aria-label="Play ${w.t} with sound">
+     <span class="fv"><video src="media/${w.id}.mp4" poster="${poster(w)}" muted loop playsinline preload="none"></video><span class="snd">▶ Sound</span></span>
+     <b>${w.t}</b><small>${w.s}</small></button>`).join("");
+const filmIO = new IntersectionObserver(es => es.forEach(e => { const v = e.target; if (e.isIntersecting) v.play().catch(() => {}); else v.pause(); }), {threshold: .25});
+document.querySelectorAll(".fcard video").forEach(v => filmIO.observe(v));
 
 $("#arches").innerHTML = PHOTOS.map((p, i) => `<button data-p="${i}" aria-label="Open photo ${i + 1}"><img src="media/${p}.jpg" alt="Photograph by Hanin Karkadan" loading="lazy"></button>`).join("");
 
@@ -71,6 +74,8 @@ function open(m, l, i) { mode = m; list = l; idx = i; show(); dlg.showModal(); }
 document.addEventListener("click", e => {
   const v = e.target.closest("[data-play]");
   if (v) { const l = WORK.filter(w => filter === "all" || w.k === filter); open("v", l, Math.max(0, l.findIndex(w => w.id === v.dataset.play))); return; }
+  const f = e.target.closest("[data-film]");
+  if (f) { open("v", FILMS, FILMS.findIndex(w => w.id === f.dataset.film)); return; }
   const p = e.target.closest("[data-p]");
   if (p) open("p", PHOTOS, +p.dataset.p);
 });
@@ -86,8 +91,8 @@ document.addEventListener("keydown", e => { if (!dlg.open) return; if (e.key ===
 /* nav highlight + reveal */
 const links = [...document.querySelectorAll(".side a")];
 const secIO = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) links.forEach(a => a.classList.toggle("on", a.getAttribute("href") === "#" + e.target.id)); }), {rootMargin: "-45% 0px -50% 0px"});
-["top","work","about","lens","contact"].forEach(id => { const el = document.getElementById(id); if (el) secIO.observe(el); });
+["top","work","films","about","lens","contact"].forEach(id => { const el = document.getElementById(id); if (el) secIO.observe(el); });
 const revIO = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); revIO.unobserve(e.target); } }), {rootMargin: "0px 0px -8% 0px"});
-document.querySelectorAll(".intro, .txt, .collage, .svc li, .roles li, .sec h2").forEach(el => { el.classList.add("rv"); revIO.observe(el); });
+document.querySelectorAll(".intro, .txt, .collage, .svc li, .roles li, .sec h2, .filmhead").forEach(el => { el.classList.add("rv"); revIO.observe(el); });
 $("#y").textContent = new Date().getFullYear();
 }

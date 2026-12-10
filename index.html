@@ -13,7 +13,7 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Syne:wght@600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=5">
+<link rel="stylesheet" href="style.css?v=6">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -30,7 +30,7 @@
 
 <header class="top">
   <nav class="side" aria-label="Main">
-    <a href="#top" class="on">Explore <i>→</i></a><a href="#work">Work</a><a href="#about">About</a><a href="#lens">Photography</a><a href="#contact">Contact</a>
+    <a href="#top" class="on">Explore <i>→</i></a><a href="#work">AI work</a><a href="#films">Films</a><a href="#about">About</a><a href="#lens">Photography</a><a href="#contact">Contact</a>
   </nav>
   <a class="mark" href="#top">HANIN</a>
   <a class="mailicon" href="#contact" aria-label="Contact">✉</a>
@@ -52,16 +52,23 @@
   </section>
 
   <section class="band" id="work">
-    <div class="tabs" role="tablist" aria-label="Work type">
-      <button role="tab" data-f="film" aria-selected="false">Shot &amp; edited</button>
-      <button role="tab" data-f="ai" aria-selected="true">AI WORK</button>
-      <button role="tab" data-f="all" aria-selected="false">All</button>
+    <div class="bandhead">
+      <h2>AI WORK</h2>
+      <p>Generated, animated and edited by me for brands like STC, Pepsi and Coufique.</p>
     </div>
     <div class="car">
       <button class="arw prev" aria-label="Previous">←</button>
       <div class="rail" id="rail"></div>
       <button class="arw next" aria-label="Next">→</button>
     </div>
+  </section>
+
+  <section class="films" id="films">
+    <div class="filmhead">
+      <h2>SHOT<br><span>&amp; edited</span></h2>
+      <p>Real cameras, real places. Filmed and edited by me for GODIVA, Azam Al-Oud and Historic Jeddah.</p>
+    </div>
+    <div class="fgrid" id="fgrid"></div>
   </section>
 
   <section class="about" id="about">
@@ -131,6 +138,6 @@
   <button class="nv nx" aria-label="Next">›</button>
 </dialog>
 
-<script src="main.js?v=5"></script>
+<script src="main.js?v=6"></script>
 </body>
 </html>
