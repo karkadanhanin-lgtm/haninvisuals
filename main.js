@@ -25,7 +25,6 @@ const WORK = [
   {id:"clip-jeddah", poster:"poster-jeddah", t:"Colors of Historic Jeddah", s:"Shot & edited", k:"film"},
   {id:"clip-godiva", poster:"poster-godiva", t:"GODIVA", s:"Videography & edit", k:"film"},
   {id:"clip-azam", poster:"poster-azam", t:"Azam Al-Oud", s:"Shot & edited", k:"film"},
-  {id:"clip-boxes", poster:"poster-boxes", t:"GODIVA chocolate", s:"Product video", k:"film"},
   {id:"clip-sunrise", poster:"poster-sunrise", t:"Al-Balad at night", s:"Shot & edited", k:"film"},
 ];
 const PHOTOS = ["DSC03221","DSC01667","123","DSC09728","DSC00918","DSC09186","DSC7832","DSC00717","DSC09724","DSC00921","DSC09217","DSC01665","DSC00713","DSC09718","DSC09079"];
