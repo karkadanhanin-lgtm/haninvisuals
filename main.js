@@ -17,6 +17,11 @@ const WORK = [
   {id:"film-dessert", t:"Desserts", s:"Café reel", k:"film"},
   {id:"film-breakfast", t:"Breakfast", s:"Café reel", k:"film"},
   {id:"film-taalaqi", t:"Ta'alaqi", s:"Beauty retail campaign", k:"film"},
+  {id:"clip-jeddah", poster:"poster-jeddah", t:"Colors of Historic Jeddah", s:"Shot & edited", k:"film"},
+  {id:"clip-godiva", poster:"poster-godiva", t:"GODIVA", s:"Videography & edit", k:"film"},
+  {id:"clip-azam", poster:"poster-azam", t:"Azam Al-Oud", s:"Shot & edited", k:"film"},
+  {id:"clip-boxes", poster:"poster-boxes", t:"GODIVA chocolate", s:"Product video", k:"film"},
+  {id:"clip-sunrise", poster:"poster-sunrise", t:"Al-Balad at night", s:"Shot & edited", k:"film"},
 ];
 const PHOTOS = ["DSC03221","DSC01667","123","DSC09728","DSC00918","DSC09186","DSC7832","DSC00717","DSC09724","DSC00921","DSC09217","DSC01665","DSC00713","DSC09718","DSC09079"];
 const poster = w => `media/${w.poster || w.id}.jpg`;
@@ -51,10 +56,12 @@ $(".car .prev").onclick = () => slide(-1);
 $(".car .next").onclick = () => slide(1);
 
 const FILMS = WORK.filter(w => w.k === "film");
-$("#fgrid").innerHTML = FILMS.map(w =>
+const fcard = w =>
   `<button class="fcard ${w.sh || "v"}" data-film="${w.id}" aria-label="Play ${w.t} with sound">
-     <span class="fv"><video src="media/${w.id}-prev.mp4" poster="${poster(w)}" muted loop playsinline preload="none"></video><span class="snd">▶ Sound</span></span>
-     <b>${w.t}</b><small>${w.s}</small></button>`).join("");
+     <span class="fv"><video src="media/${w.id}${w.id.startsWith("film-") ? "-prev" : ""}.mp4" poster="${poster(w)}" muted loop playsinline preload="none"></video><span class="snd">▶ Sound</span></span>
+     <b>${w.t}</b><small>${w.s}</small></button>`;
+$("#ffeat").innerHTML = FILMS.filter(w => w.sh).map(fcard).join("");
+$("#fgrid").innerHTML = FILMS.filter(w => !w.sh).map(fcard).join("");
 const filmIO = new IntersectionObserver(es => es.forEach(e => { const v = e.target; if (e.isIntersecting) v.play().catch(() => {}); else v.pause(); }), {threshold: .25});
 document.querySelectorAll(".fcard video").forEach(v => filmIO.observe(v));
 
