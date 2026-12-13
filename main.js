@@ -5,6 +5,7 @@ const WORK = [
   {id:"ai-shams-tote", t:"SHAMS tote bag", s:"AI campaign", k:"ai"},
   {id:"ai-stc", t:"STC", s:"AI teaser", k:"ai"},
   {id:"ai-pepsi-app", t:"Pepsi", s:"AI campaign", k:"ai"},
+  {id:"ai-pepsi-3", t:"Pepsi", s:"AI campaign", k:"ai"},
   {id:"ai-pepsi", t:"Pepsi Delivery", s:"AI reel", k:"ai"},
   {id:"ai-aquafina", t:"Aquafina", s:"AI campaign", k:"ai"},
   {id:"ai-cofique", t:"Coufique", s:"AI campaign", k:"ai"},
