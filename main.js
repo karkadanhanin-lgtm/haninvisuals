@@ -16,7 +16,7 @@ const WORK = [
   {id:"film-basali", t:"Al Basali", s:"Restaurant film", k:"film"},
   {id:"film-dessert", t:"Desserts", s:"Café reel", k:"film"},
   {id:"film-breakfast", t:"GODIVA Breakfast", s:"Café reel", k:"film"},
-  {id:"film-taalaqi", t:"Ta'alaqi", s:"Beauty retail campaign", k:"film"},
+  {id:"film-taalaqi", t:"Panda", s:"Beauty retail campaign", k:"film"},
   {id:"clip-jeddah", poster:"poster-jeddah", t:"Colors of Historic Jeddah", s:"Shot & edited", k:"film"},
   {id:"clip-godiva", poster:"poster-godiva", t:"GODIVA", s:"Videography & edit", k:"film"},
   {id:"clip-azam", poster:"poster-azam", t:"Azam Al-Oud", s:"Shot & edited", k:"film"},
