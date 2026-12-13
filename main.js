@@ -23,9 +23,9 @@ const WORK = [
   {id:"film-breakfast", t:"GODIVA Breakfast", s:"Café reel", k:"film"},
   {id:"film-taalaqi", t:"Panda", s:"Beauty retail campaign", k:"film"},
   {id:"film-jeddah", t:"Colors of Historic Jeddah", s:"Shot & edited", k:"film"},
-  {id:"clip-godiva", poster:"poster-godiva", t:"GODIVA", s:"Videography & edit", k:"film"},
+  {id:"film-godiva", t:"GODIVA", s:"Videography & edit", k:"film"},
   {id:"film-azam", t:"Azam Al-Oud", s:"Shot & edited", k:"film"},
-  {id:"clip-sunrise", poster:"poster-sunrise", t:"Al-Balad at night", s:"Shot & edited", k:"film"},
+  {id:"film-sunrise", t:"Al-Balad Sunrise", s:"Shot & edited", k:"film"},
 ];
 const PHOTOS = ["DSC03221","DSC01667","123","DSC09728","DSC00918","DSC09186","DSC7832","DSC00717","DSC09724","DSC00921","DSC09217","DSC01665","DSC00713","DSC09718","DSC09079"];
 const poster = w => `media/${w.poster || w.id}.jpg`;
