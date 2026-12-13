@@ -18,16 +18,16 @@ const WORK = [
   {id:"film-acq", t:"Acquaint showreel", s:"Agency reel · edit", k:"film", sh:"t"},
   {id:"film-boxes", t:"GODIVA boxes", s:"Product film", k:"film"},
   {id:"film-hotchoc", t:"GODIVA Hot Chocolate", s:"Café reel", k:"film"},
-  {id:"film-basali", t:"Al Basali", s:"Restaurant film", k:"film"},
+  {id:"film-basali", t:"Al Basali", s:"Documentary Reel", k:"film"},
   {id:"film-dessert", t:"Desserts", s:"Café reel", k:"film"},
   {id:"film-breakfast", t:"GODIVA Breakfast", s:"Café reel", k:"film"},
   {id:"film-taalaqi", t:"Panda", s:"Beauty retail campaign", k:"film"},
-  {id:"film-jeddah", t:"Colors of Historic Jeddah", s:"Shot & edited", k:"film"},
-  {id:"film-godiva", t:"GODIVA", s:"Videography & edit", k:"film"},
-  {id:"film-chocbox", t:"GODIVA Chocolate Box", s:"Shot & edited", k:"film"},
-  {id:"film-seq05", t:"GODIVA", s:"Shot & edited", k:"film"},
-  {id:"film-azam", t:"Azam Al-Oud", s:"Shot & edited", k:"film"},
-  {id:"film-sunrise", t:"Al-Balad Sunrise", s:"Shot & edited", k:"film"},
+  {id:"film-jeddah", t:"Colors of Historic Jeddah", s:"Al-Balad Reel", k:"film"},
+  {id:"film-godiva", t:"GODIVA", s:"Valentine’s Reel", k:"film"},
+  {id:"film-chocbox", t:"GODIVA Chocolate Box", s:"Christmas Reel", k:"film"},
+  {id:"film-seq05", t:"GODIVA", s:"Christmas Reel", k:"film"},
+  {id:"film-azam", t:"Azam Al-Oud", s:"Documentary Reel", k:"film"},
+  {id:"film-sunrise", t:"Al-Balad Sunrise", s:"Al-Balad Reel", k:"film"},
 ];
 const PHOTOS = ["DSC03221","DSC01667","123","DSC09728","DSC00918","DSC09186","DSC7832","DSC00717","DSC09724","DSC00921","DSC09217","DSC01665","DSC00713","DSC09718","DSC09079"];
 const poster = w => `media/${w.poster || w.id}.jpg`;
