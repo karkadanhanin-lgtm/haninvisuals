@@ -24,6 +24,8 @@ const WORK = [
   {id:"film-taalaqi", t:"Panda", s:"Beauty retail campaign", k:"film"},
   {id:"film-jeddah", t:"Colors of Historic Jeddah", s:"Shot & edited", k:"film"},
   {id:"film-godiva", t:"GODIVA", s:"Videography & edit", k:"film"},
+  {id:"film-chocbox", t:"GODIVA Chocolate Box", s:"Shot & edited", k:"film"},
+  {id:"film-seq05", t:"GODIVA", s:"Shot & edited", k:"film"},
   {id:"film-azam", t:"Azam Al-Oud", s:"Shot & edited", k:"film"},
   {id:"film-sunrise", t:"Al-Balad Sunrise", s:"Shot & edited", k:"film"},
 ];
