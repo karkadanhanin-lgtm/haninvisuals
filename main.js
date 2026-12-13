@@ -9,11 +9,14 @@ const WORK = [
   {id:"ai-real1", t:"Pepsi Delivery · Lipton", s:"AI campaign", k:"ai"},
   {id:"ai-acq", t:"Acquaint", s:"AI agency reel", k:"ai"},
   {id:"ai-nostalgia", t:"Nostalgia", s:"AI short film", k:"ai"},
-  {id:"clip-jeddah", poster:"poster-jeddah", t:"Colors of Historic Jeddah", s:"Shot & edited", k:"film"},
-  {id:"clip-godiva", poster:"poster-godiva", t:"GODIVA", s:"Videography & edit", k:"film"},
-  {id:"clip-azam", poster:"poster-azam", t:"Azam Al-Oud", s:"Shot & edited", k:"film"},
-  {id:"clip-boxes", poster:"poster-boxes", t:"GODIVA boxes", s:"Product video", k:"film"},
-  {id:"clip-sunrise", poster:"poster-sunrise", t:"Al-Balad at night", s:"Shot & edited", k:"film"},
+  {id:"film-bsf", t:"BSF × Roshn League", s:"Shot & edited", k:"film", sh:"w"},
+  {id:"film-acq", t:"Acquaint showreel", s:"Agency reel · edit", k:"film", sh:"t"},
+  {id:"film-boxes", t:"GODIVA boxes", s:"Product film", k:"film"},
+  {id:"film-hotchoc", t:"Hot Chocolate", s:"Café reel", k:"film"},
+  {id:"film-basali", t:"Al Basali", s:"Restaurant film", k:"film"},
+  {id:"film-dessert", t:"Desserts", s:"Café reel", k:"film"},
+  {id:"film-breakfast", t:"Breakfast", s:"Café reel", k:"film"},
+  {id:"film-taalaqi", t:"Ta'alaqi", s:"Beauty retail campaign", k:"film"},
 ];
 const PHOTOS = ["DSC03221","DSC01667","123","DSC09728","DSC00918","DSC09186","DSC7832","DSC00717","DSC09724","DSC00921","DSC09217","DSC01665","DSC00713","DSC09718","DSC09079"];
 const poster = w => `media/${w.poster || w.id}.jpg`;
@@ -49,8 +52,8 @@ $(".car .next").onclick = () => slide(1);
 
 const FILMS = WORK.filter(w => w.k === "film");
 $("#fgrid").innerHTML = FILMS.map(w =>
-  `<button class="fcard" data-film="${w.id}" aria-label="Play ${w.t} with sound">
-     <span class="fv"><video src="media/${w.id}.mp4" poster="${poster(w)}" muted loop playsinline preload="none"></video><span class="snd">▶ Sound</span></span>
+  `<button class="fcard ${w.sh || "v"}" data-film="${w.id}" aria-label="Play ${w.t} with sound">
+     <span class="fv"><video src="media/${w.id}-prev.mp4" poster="${poster(w)}" muted loop playsinline preload="none"></video><span class="snd">▶ Sound</span></span>
      <b>${w.t}</b><small>${w.s}</small></button>`).join("");
 const filmIO = new IntersectionObserver(es => es.forEach(e => { const v = e.target; if (e.isIntersecting) v.play().catch(() => {}); else v.pause(); }), {threshold: .25});
 document.querySelectorAll(".fcard video").forEach(v => filmIO.observe(v));
