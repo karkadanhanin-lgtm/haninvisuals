@@ -8,7 +8,7 @@ const WORK = [
   {id:"ai-pepsi-3", t:"Pepsi", s:"AI campaign", k:"ai"},
   {id:"ai-pepsi", t:"Pepsi Delivery", s:"AI reel", k:"ai"},
   {id:"ai-aquafina", t:"Aquafina", s:"AI campaign", k:"ai"},
-  {id:"ai-cofique", t:"Coufique", s:"AI campaign", k:"ai"},
+  {id:"ai-cofique", t:"Coufique", s:"Assistant, AI frame generation", k:"ai"},
   {id:"ai-real3", t:"Pepsi Delivery", s:"AI campaign", k:"ai"},
   {id:"ai-jeddahshop", t:"Jeddah Shopping", s:"AI campaign", k:"ai"},
   {id:"ai-real1", t:"Pepsi Delivery · Lipton", s:"AI campaign", k:"ai"},
